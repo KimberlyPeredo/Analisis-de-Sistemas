@@ -1,0 +1,7 @@
+# Ignorar el video pesado
+video explicativo.mp4
+*.mp4
+
+# Ignorar entornos y carpetas innecesarias
+.venv/
+node_modules/

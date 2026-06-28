@@ -1,0 +1,117 @@
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  color: #e2e8f0;
+}
+
+/* CONTENEDOR */
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+/* TITULOS */
+.title {
+  text-align: center;
+  font-weight: bold;
+  color: #22c55e;
+  letter-spacing: 1px;
+}
+
+/* BOTÓN PRINCIPAL */
+.button.is-primary {
+  float: right;
+  margin-bottom:20px;
+  background: linear-gradient(135deg, #22c55e, #4ade80);
+  border: none;
+  color: white;
+}
+
+/* CAJAS */
+.box {
+  border-radius: 15px;
+  background: #1e293b;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* TABLA */
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+  background: transparent;
+  color: #e2e8f0;
+}
+
+.table th {
+  background: #22c55e;
+  color: white;
+}
+
+.table tr:hover {
+  background: rgba(255,255,255,0.05);
+}
+
+.table img {
+  border-radius: 50%;
+  border: 2px solid #22c55e;
+}
+
+/* BOTONES */
+.button {
+  transition: 0.3s;
+}
+
+.button:hover {
+  transform: scale(1.05);
+}
+
+.button.is-info {
+  background: #38bdf8;
+  color: white;
+}
+
+.button.is-danger {
+  background: #f43f5e;
+  color: white;
+}
+
+/* MODAL */
+.modal-background {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.modal-card {
+  background: #1e293b;
+  color: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.modal-card-head {
+  background: linear-gradient(135deg, #22c55e, #4ade80);
+  color: white;
+  font-weight: bold;
+}
+
+.modal-card-body {
+  background: #1e293b;
+  padding: 20px;
+}
+
+.modal-card-head .delete {
+  background: rgba(255,255,255,0.3);
+}
+
+/* INPUTS */
+.input {
+  background: #0f172a;
+  color: white;
+  border: 1px solid #334155;
+}
+
+/* BOTÓN GUARDAR */
+.button.is-success {
+  width: 100%;
+  background: linear-gradient(135deg, #22c55e, #4ade80);
+}
